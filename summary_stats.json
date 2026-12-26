@@ -1,0 +1,46 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce GTX 1060",
+    "vram_total_mib": 6144,
+    "os": "Windows",
+    "ollama_version": "0.40.26"
+  },
+  "dataset": {
+    "pilot_images": 116,
+    "similar_groups": 6,
+    "total_non_system_images_on_drive": 59998
+  },
+  "models": {
+    "qwen2.5vl:3b": {
+      "vram_used_mib": 4157,
+      "gpu_offload_pct": 100,
+      "stage_a_avg_s_per_image": 16.84,
+      "summary": {
+        "keep": 66,
+        "informative": 49,
+        "unclear": 1,
+        "redundant": 6,
+        "order_swap_tie": 2
+      }
+    },
+    "gemma3:4b": {
+      "vram_used_mib": 3996,
+      "gpu_offload_pct": 100,
+      "stage_a_warm_median_s_per_image": 12.15,
+      "stage_a_warm_median_tok_per_s": 34.1,
+      "stage_b_per_call_median_s": 22.15,
+      "summary": {
+        "keep": 63,
+        "informative": 52,
+        "unclear": 1,
+        "redundant": 5,
+        "order_swap_tie": 4
+      }
+    }
+  },
+  "agreement": {
+    "stage_a_exact": "113/116 (97.4%)",
+    "full_category_plus_redundant": "112/116 (96.6%)",
+    "stage_a_disagreements_won_by_gemma": "3/3"
+  }
+}
